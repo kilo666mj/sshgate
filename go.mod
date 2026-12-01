@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/prometheus/client_golang v1.25.0
 	go.michaelspost.com/gatekit v0.7.4
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
